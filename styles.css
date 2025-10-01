@@ -1,0 +1,85 @@
+body{
+  font-family: arial, sans-serif;
+  background-color: #f0f2f5;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container{
+  text-align: center;
+}
+
+.logo{
+  color: #2a59b7;
+  font-size: 48px;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.login-form{
+  background-color: #fff;
+  padding: 20px;
+  width: 370px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.login-form input{
+  width: 90%;
+  padding: 14px;
+  margin: 10px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+}
+
+.login-page{
+  width: 100%;
+  padding: 14px;
+  background-color: #2a59b7;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+.forget{
+  display: block;
+  margin: 20px 0;
+  height: 1px;
+  background-color: #ddd;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+hr{
+  margin: 20px 0;
+  border: 0;
+  height: 1px;
+  background: #ddd;
+}
+
+.create-btn{
+  background-color: #2a59b7;
+  color: #fff;
+  font-weight: bold;
+  padding: 12px;
+  width: 60%;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.create-page a{
+color: #1877f2;
+text-decoration: none;
+font-weight: bold;
+}
